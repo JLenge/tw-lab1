@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300italic,700,700italic">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css">  
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />  
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>My favorite movies to watch</h1>
+
+    </header>
+
+    <nav></nav>
+
+    <main>
+        <div class="container">
+            <div class="row">
+                <div class="column">
+                <h2>Titles</h2>
+
+                <ul id="moviesList" style="list-style-type: none;">
+                    <li>
+                        <input type="checkbox">
+                        The Matrix, 1999, Keanu Reeves, Laurence Fishburne
+                    </li>
+                    <li>
+                        <input type="checkbox">
+                        Indiana Jones, 1989, Harrison Ford, Sean Connery
+                    </li>
+                    <li>
+                        <input type="checkbox">
+                        Casino Royal, 2006, Daniel Craig, Eva Green
+                    </li>
+                </ul>                      
+                </div>
+                <div class="column">
+                <h3>Add movie</h3>
+                <form id="move-form">
+                    <label for="title">Title:</label>
+                    <input type="text" id="title">
+                    <br>
+
+                    <label for="year">Year:</label>
+                    <input type="text" id="year">
+                    <br>                    
+
+                    <label for="actors">Actors:</label>
+                    <input type="text" id="actors">
+                    <br>
+                    <br>     
+                    
+                    <button type="button" onclick="addMovie()">
+                            <i class="fa-solid fa-file-circle-plus" aria-hidden="true"></i> Add
+                    </button>
+                </form>                
+                </div>
+            </div>
+            <section>
+     
+
+                <button type="button" id="delete-btn" onclick="deleteMovies()">
+                    <i class="fa-regular fa-trash"></i> Delete selected
+                </button>                     
+            </section>
+            <article>
+
+            </article>
+        </div>
+
+        <aside></aside>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; My Movie Database. All rights reserved.</p>
+    </footer>
+</body>
+</html>
